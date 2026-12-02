@@ -375,6 +375,11 @@ consumer patch). `mintlayer-core-primitives` is pulled transitively from
 `github.com/mintlayer/mintlayer-core-primitives`. Keep the committed
 `Cargo.lock` for reproducible builds.
 
+## Security
+
+See [SECURITY.md](SECURITY.md) for how to report security issues, bug
+bounty scope, and supported components.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
